@@ -142,12 +142,6 @@ git commit -m "Add awesome new feature"
 # Push to your fork
 git push origin feature/awesome-idea
 ```
-```
-<div align="center">
-🎮 "Code at night, rise at dawn."
-
+<div align="center"> 🎮 "Code at night, rise at dawn."
 🩸 Built with ❤️, React, and a hint of darkness.
-Made for learning, exploring, and experimenting with 3D web technologies.
-
-</div>
-```
+Made for learning, exploring, and experimenting with 3D web technologies. </div>
